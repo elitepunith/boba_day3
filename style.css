@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Bentham&family=Gravitas+One&family=Lobster&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Pacifico&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+
+    background-color: rgb(12, 12, 11);
+}
+
+.ei {
+
+ color: aliceblue;
+
+  font-family: "Pacifico", cursive;
+  font-weight: 400;
+  font-style: normal;
+
+  text-align: center;
+
+}
+
+.mm {
+
+    color: aliceblue;
+
+    font-family: "Pacifico", cursive;
+  font-weight: 400;
+  font-style: normal;
+
+  text-align: left;
+
+}
+
+.ww {
+
+    color: aliceblue;
+
+    font-family: 'Courier New', Courier, monospace;
+
+    line-height: 1.6 ;
+}
+
+.vv {
+
+    color: aliceblue;
+
+    font-family: 'Courier New', Courier, monospace;
+}
+
+footer {
+
+    color: aliceblue;
+
+    font-family: 'Courier New', Courier, monospace;
+
+    text-align: center;
+}
